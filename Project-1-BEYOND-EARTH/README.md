@@ -71,7 +71,7 @@ Project-1-BEYOND-EARTH/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR-REPOSITORY-LINK
+   git clone https://github.com/AdityaRDev/HTML-CSS-Project/tree/main/Project-1-BEYOND-EARTH
    ```
 
 2. Open the project folder.
