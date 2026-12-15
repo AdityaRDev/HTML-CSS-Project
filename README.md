@@ -6,7 +6,7 @@ A collection of my projects built using HTML5 and CSS3.
 
 ### Project 1 – BEYOND EARTH 🌌
 
-- **Live Demo:** [View Project](YOUR-LIVE-DEMO-LINK)
+- **Live Demo:** [View Project](https://html-css-project-nine-self.vercel.app/)
 - **Source Code:** [View Folder](./Project-1-BEYOND-EARTH/)
 
 ---
