@@ -13,4 +13,4 @@ A collection of my projects built using HTML5 and CSS3.
 
 **More projects coming soon... 🚀**
 
-**Developer:** [Aditya Renuse](https://github.com/Aditya5037R)
+**Developer:** [Aditya Renuse](https://github.com/AdityaRDev)
