@@ -86,7 +86,7 @@ The main purpose of this project is to improve my frontend development skills by
 
 **Aditya Renuse**
 
-- GitHub: [Aditya5037R](https://github.com/Aditya5037R)
+- GitHub: [Aditya5037R](https://github.com/AdityaRDev)
 - LinkedIn: [Aditya Renuse](https://www.linkedin.com/in/aditya-renuse-0b8136323/)
 
 ---
