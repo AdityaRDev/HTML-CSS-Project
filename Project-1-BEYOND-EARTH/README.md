@@ -6,7 +6,7 @@ BEYOND EARTH is a modern, space-themed, single-page website built using HTML and
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** [View BEYOND EARTH](YOUR-LIVE-DEMO-LINK-HERE)
+🔗 **Live Website:** [View BEYOND EARTH](https://html-css-project-nine-self.vercel.app/)
 
 ## 📌 About the Project
 
